@@ -6,7 +6,7 @@ This is a guide to set up the development environment for developers.
 * Android Studio (emulator)
 
 2. Clone the repository:
-git clone https://github.com/kennyphan100/MyTransitMTL.git
+`git clone https://github.com/kennyphan100/MyTransitMTL.git`
 
 3. 
 
