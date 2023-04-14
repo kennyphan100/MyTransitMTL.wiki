@@ -5,7 +5,7 @@ This is a guide to set up the development environment for developers.
 * Visual Studio Code
 * Android Studio (emulator)
 
-2. Open a terminal anmd install the Expo CLI:
+2. Open a terminal and install the Expo CLI:
 `npm install -g expo-cli`
 
 3. Clone the repository:
