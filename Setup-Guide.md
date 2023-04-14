@@ -11,10 +11,10 @@ This is a guide to set up the development environment for developers.
 3. Install the Expo CLI:
 `npm install -g expo-cli`
 
-3. cd to the project and run:
+4. cd to the project and run:
 `npm install`
 
-4. Run the project by running:
+5. Run the project by running:
 `npm start`
 
 
