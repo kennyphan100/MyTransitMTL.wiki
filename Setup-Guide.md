@@ -16,8 +16,8 @@ This is a guide to set up the development environment for developers.
 
 5. Open Android Studio and go into Device Manager. Create a device (i.e. Pixel 4), and run the emulator.
 
-5. Run the project by running:
+6. Run the project by running:
 `npm start`
 
-
+7. The app should appear on the device emulator.
 
