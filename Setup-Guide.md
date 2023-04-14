@@ -5,11 +5,11 @@ This is a guide to set up the development environment for developers.
 * Visual Studio Code
 * Android Studio (emulator)
 
-2. Open a terminal and clone the repository:
-`git clone https://github.com/kennyphan100/MyTransitMTL.git`
-
-3. Install the Expo CLI:
+2. Open a terminal anmd install the Expo CLI:
 `npm install -g expo-cli`
+
+3. Clone the repository:
+`git clone https://github.com/kennyphan100/MyTransitMTL.git`
 
 4. cd to the project and run:
 `npm install`
