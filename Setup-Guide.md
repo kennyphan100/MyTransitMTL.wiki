@@ -8,7 +8,11 @@ This is a guide to set up the development environment for developers.
 2. Clone the repository:
 `git clone https://github.com/kennyphan100/MyTransitMTL.git`
 
-3. 
+3. cd to the project and run:
+`npm install`
+
+4. Run the project by running:
+`npm start`
 
 
 
